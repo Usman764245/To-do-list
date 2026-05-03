@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  background: url("new.jpg");
+  background-size: cover;
+}
+.maindiv {
+  height: 500px;
+  width: 50%;
+  border: 1px solid black;
+  border-radius: 10px;
+  margin-top: 10px;
+  box-shadow: 0px 0px 10px black;
+  backdrop-filter: blur(20px);
+  border: none;
+}
+h1 {
+  color: black;
+  font-size: 50px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: auto 100px;
+  color: white;
+  margin-top: 10px;
+}
+input {
+  height: 30px;
+  width: 400px;
+  border: 1px solid black;
+  outline: none;
+  margin-left: 50px;
+  margin-top: 120px;
+  padding-left: 8px;
+  border-color: gray;
+  color: black;
+  font-size: 15px;
+  border-radius: 4px;
+  border: none;
+  box-shadow: 0px 0px 6px white;
+}
+
+.Add {
+  height: 30px;
+  width: 80px;
+  border: 1px solid green;
+  outline: none;
+  background-color: green;
+  color: white;
+  border-radius: 2px;
+  letter-spacing: 1px;
+  box-shadow: 0px 0px 4px green;
+  cursor: pointer;
+  margin-left: 3px;
+}
+.Add:hover {
+  box-shadow: 0px 0px 7px green;
+}
+li {
+  position: fixed;
+  position: relative;
+  left: 11%;
+  margin-top: 20px;
+  color: blue;
+  font-size: 20px;
+  font-weight: 700;
+  padding-left: 0px;
+}
+.delete {
+  position: fixed;
+  margin-left: 355px;
+  height: 30px;
+  width: 80px;
+  border: 1px solid red;
+  outline: none;
+  background-color: red;
+  color: white;
+  letter-spacing: 1px;
+  box-shadow: 0px 0px 4px red;
+  cursor: pointer;
+  border-radius: 2px;
+}
+.delete:hover {
+  box-shadow: 0px 0px 6px red;
+}
